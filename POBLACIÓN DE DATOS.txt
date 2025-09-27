@@ -1,0 +1,66 @@
+--CASO 3: POBLACIÓN DE DATOS
+
+
+--1. TABLA IDIOMA-------------------------------------------------------------------------------------------------------------------------------
+
+select * from idioma;
+
+INSERT INTO idioma (nombre_idioma) values('Ingles');
+INSERT INTO idioma (nombre_idioma) values('Chino');
+INSERT INTO idioma (nombre_idioma) values('Aleman');
+INSERT INTO idioma (nombre_idioma) values('Espanol');
+INSERT INTO idioma (nombre_idioma) values('Frances');
+
+
+--2. TABLA REGION-------------------------------------------------------------------------------------------------------------------------------
+
+select * from region;
+
+INSERT INTO region (nombre_region) values('ARICA Y PARINACOTA');
+INSERT INTO region (nombre_region) values('METROPOLITANA');
+INSERT INTO region (nombre_region) values('LA ARAUCANIA');
+
+
+--3. TABLA COMUNA-------------------------------------------------------------------------------------------------------------------------------
+
+select * from comuna;
+
+insert into comuna (id_comuna, comuna_nombre, id_region) values (seq_comuna.nextval, 'Arica', 7);
+insert into comuna (id_comuna, comuna_nombre, id_region) values (seq_comuna.nextval, 'Santiago', 9);
+insert into comuna (id_comuna, comuna_nombre, id_region) values (seq_comuna.nextval, 'Temuco', 11);
+
+
+
+--4. TABLA COMPANIA-----------------------------------------------------------------------------------------------------------------------------
+
+select * from compania;
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('CCyRojas', 'Amapolas', 506, 1857000, 0.5, 1101, 7);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('SenTTy', 'Los Alamos', 3490, 897000, 0.025, 1101, 7);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('Praxia LTDA', 'Las Camelias', 11098, 2157000, 0.035, 1107, 9);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('TIC spa', 'FLORES S.A', 4357, 857000, NULL, 1107, 9);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('SANTANA LTDA', 'AVDA VIC. MACKENA', 106, 757000, 0.015, 1101, 7);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('FLORES Y ASOCIADOS', 'PEDRO LATORRE', 557, 589000, 0.015, 1107, 9);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('J.A. HOFFMAN', 'LATINA D.32', 509, 1857000, 0.025, 1113, 11);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('CAGLIARI D.', 'ALAMEDA', 206, 1857000, NULL, 1107, 9);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('Rojas HNOS LTDA', 'SUCRE', 106, 957000, 0.005, 1113, 11);
+
+insert into compania (nombre_empresa, calle, numeracion, renta_promedio, pct_aumento, id_comuna, id_region)
+values ('FRIENDS P. S.A', 'SUECIA', 506, 857000, 0.015, 1113, 11);

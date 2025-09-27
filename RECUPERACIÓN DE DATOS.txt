@@ -1,0 +1,40 @@
+--CASO 4: RECUPERACIÓN DE DATOS
+
+--INFORME 1:
+
+SELECT
+  nombre_empresa AS "Nombre Empresa",
+  calle || ' ' || numeracion AS "Dirección",
+  renta_promedio AS "Renta Promedio",
+  CASE
+   WHEN pct_aumento IS NULL THEN NULL
+   ELSE ROUND(renta_promedio * (1 + pct_aumento))
+  END AS "Simulación de Renta"
+FROM
+  compania
+ORDER BY
+  renta_promedio DESC,
+  nombre_empresa ASC;
+  
+  
+  
+--INFORME 2:
+
+SELECT
+  id_empresa AS "CODIGO",
+  nombre_empresa AS "EMPRESA",
+  renta_promedio AS "PROM RENTA ACTUAL",
+  CASE
+    WHEN pct_aumento IS NULL THEN NULL
+    ELSE ROUND(pct_aumento + 0.15, 3)
+  END AS "PCT AUMENTADO EN 15%",
+  CASE
+    WHEN pct_aumento IS NULL THEN NULL
+    ELSE ROUND(renta_promedio * (pct_aumento + 0.15))
+  END AS "RENTA AUMENTADA"
+FROM
+  compania
+ORDER BY
+  renta_promedio ASC,
+  nombre_empresa DESC;
+
